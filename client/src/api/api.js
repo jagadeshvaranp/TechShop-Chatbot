@@ -1,0 +1,1 @@
+export const API_URL = "https://techshop-chatbot-backend.onrender.com/api/chat";
