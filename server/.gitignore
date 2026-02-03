@@ -1,0 +1,11 @@
+# Ignore node_modules (too heavy)
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Ignore Secrets (CRITICAL)
+.env
+.DS_Store
+
+# Ignore Build files
+dist/
